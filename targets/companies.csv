@@ -1,0 +1,4 @@
+company_name,industry,url,contact_url,status,sent_date
+有限会社アーネスト不動産,不動産業,https://example-estate.co.jp,,未送信,
+株式会社サンプル建設,建設業,https://example-construction.co.jp,,未送信,
+合同会社テスト商事,卸売業,https://example-trading.co.jp,https://example-trading.co.jp/contact,未送信,
